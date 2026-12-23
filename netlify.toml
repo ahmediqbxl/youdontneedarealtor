@@ -1,2 +1,10 @@
 [build]
   publish = "."
+
+# closr.ca/youdontneedarealtor is the maintained copy of this page. Sending the
+# whole domain there stops an old copy competing with it in search.
+[[redirects]]
+  from = "/*"
+  to = "https://closr.ca/youdontneedarealtor"
+  status = 301
+  force = true
